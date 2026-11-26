@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brython Template</title>
+    <link rel="icon" type="image/svg+xml" href="./public/favicon.svg" />
+    <link rel="stylesheet" href="./public/assets/tailwind.css" />
+    <script src="./public/vendor/brython.js" defer></script>
+    <script src="./public/vendor/brython_stdlib.js" defer></script>
+  </head>
+  <body
+    class="min-h-screen bg-slate-950 text-slate-100 antialiased"
+    onload="brython({ pythonpath: ['src'] })"
+  >
+    <div id="app">
+      <div class="flex min-h-screen items-center justify-center">
+        <p class="text-sm text-slate-400">Đang khởi tạo Brython runtime...</p>
+      </div>
+    </div>
+    <script type="text/python" src="./src/main.py"></script>
+  </body>
+</html>
